@@ -1,5 +1,7 @@
 # Multi-Agent Market Research & Report Generator
 
+- **Repository**: https://github.com/Rishkeshsoni/market-research-agent
+
 A multi-agent system built with **CrewAI** that orchestrates specialized AI agents to conduct market research, analyze financial data, and generate professional PDF reports.
 
 ## 🏗️ Architecture
@@ -71,7 +73,7 @@ market-research-agent/
 1. **Clone the repository:**
 
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Rishkeshsoni/market-research-agent.git
    cd market-research-agent
    ```
 
