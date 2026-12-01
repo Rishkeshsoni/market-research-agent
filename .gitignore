@@ -1,0 +1,29 @@
+# Environment
+.env
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output (keep sample outputs, ignore generated ones)
+output/*.pdf
+!output/sample/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Benchmarks
+benchmarks.json
